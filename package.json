@@ -1,10 +1,10 @@
 {
-  "name": "agent-collaboration-mcp",
+  "name": "@iflow-mcp/nishimoto265-agent-collaboration-mcp",
   "version": "3.4.2",
   "description": "Self-contained MCP server for multi-agent collaboration with automatic authentication delegation and complete tmux session management - no external dependencies required",
   "main": "index.js",
   "bin": {
-    "agent-collaboration-mcp": "./bin/mcp-server-agent-collaboration"
+    "iflow-mcp-nishimoto265-agent-collaboration-mcp": "./bin/mcp-server-agent-collaboration"
   },
   "scripts": {
     "start": "node index.js",
